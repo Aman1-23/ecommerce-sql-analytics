@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Data (raw CSVs are large / may contain sensitive data — keep out of git)
+data/*.csv
+
+# OS / editor
+.DS_Store
+.vscode/
